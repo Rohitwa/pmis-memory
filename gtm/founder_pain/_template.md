@@ -1,5 +1,7 @@
 # Founder pain profile · <Company>
 
+Problem first: what hurts and why. No product fit in this document.
+
 Researched <date> · Sources at the end · Every claim carries a source or is marked (inference)
 
 ## 1. Snapshot
@@ -24,7 +26,7 @@ Places to look:
 - New plants or sites
 - Delayed results or filings
 
-## 4. Finance and operations pains (where Ohm fits)
+## 4. Finance and operations pains
 - Month-end close and consolidation across sites and companies
 - Supplier bill volume, payables control, duplicate payments
 - Working capital: receivables, inventory, bank reporting
@@ -36,12 +38,6 @@ Places to look:
 2.
 3.
 
-## 6. Ohm angle
-- Which Ohm leg solves which pain
-- The one-line pitch for this founder
-- The opening question for the first call
-- Who to reach: founder, CFO, or head of accounts; possible warm intro
-
-## 7. Open questions to confirm on the call
+## 6. Open questions to confirm with the founder
 
 ## Sources
