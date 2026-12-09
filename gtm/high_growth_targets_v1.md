@@ -84,6 +84,58 @@ AI-infrastructure leads with no growth figure yet: CG Power (₹900 Cr US data-c
 
 Mid-sized construction and real estate companies grew slowly as a group in FY26 (about 5%), so few qualify. To check next: Ganesh Housing, KNR, PNC Infratech, HG Infra.
 
+## C. Electronics, electrical, robotics and power (added 9 Dec 2026)
+
+Demand in these sectors comes from AI data centres, but also from grid upgrades, renewables, smart meters and defence. AI is one driver among several, not the only one.
+
+### Electrical equipment (transformers, meters, power electronics)
+
+| Company | FY26 revenue (₹ Cr) | Growth | Driver | Multi-site / multi-company angle |
+|---|---|---|---|---|
+| Quality Power Electrical Equipments | ~1,007 (total income) | ~157% | Grid and HVDC equipment; acquisitions | Several plants and acquired companies, India and abroad |
+| Atlanta Electricals | 1,851 | ~49% | Transformers for grid and renewables | Several plants |
+| Genus Power | ~4,821 | ~91% | Smart meters | Many project sites across states |
+| Voltamp Transformers | 2,154 | ~11% | Transformers | Slow growth and falling profit, so lower priority |
+| Shilchar Technologies | 652 | ~5% | Transformers | Slow growth, so lower priority |
+| HPL Electric | ~1,811 | ~6.5% | Meters, switchgear | Slow growth, so lower priority |
+
+### Power (solar manufacturing and projects)
+
+| Company | FY26 revenue (₹ Cr) | Growth | Multi-site / multi-company angle |
+|---|---|---|---|
+| Oriana Power | ~1,814 | ~84% | Solar and storage projects, many sites and project companies |
+| Waaree Renewable Technologies | ~3,352 | ~108% | Solar EPC, many project sites |
+| KPI Green Energy | 1,990 or 2,742 | ~56% | Many plants and project companies; sources conflict on revenue |
+| Premier Energies | ~8,026 | ~21% | Several plants; large |
+| Waaree Energies | ~26,537 | ~84% | Very large; enterprise-type sale |
+
+### Electronics (EMS, defence electronics)
+
+| Company | FY26 revenue (₹ Cr) | Growth | Multi-site / multi-company angle |
+|---|---|---|---|
+| Apollo Micro Systems | 904 | ~61% | Defence electronics, several units |
+| Sahasra Electronics | 139 | ~45% | Contract electronics manufacturing; semiconductor plans |
+| Aimtron Electronics | 250–280 (guidance) | ~76% (guidance) | Contract electronics manufacturing; guidance only, check actuals |
+| Amber Enterprises | 12,186 | ~22% (electronics division +49%) | Many plants and subsidiaries; very large |
+
+Left out: PG Electroplast (+8.6%), Cyient DLM (revenue down 17%), Centum and Elin (guided 15–20% growth).
+
+### Robotics and automation
+
+| Company | Revenue (₹ Cr) | Growth | Notes |
+|---|---|---|---|
+| Addverb | ~800 (group, FY25); target ~1,300 for FY26 | high | Warehouse robotics; Reliance owns 54%, so likely on the group's systems |
+| Unbox Robotics | 13.6 (FY25); ~70–85 (FY26, projected) | ~5x | Below ₹100 Cr for now; watch list |
+| Ati Motors | ~44 (FY26, unconfirmed) | ~35% | Below ₹100 Cr; watch list |
+
+Indian robotics companies are mostly still below ₹100 Cr, so only Addverb clears the bar.
+
+### Sweet spot from this section (₹100–2,000 Cr, fast growth)
+
+Quality Power, Atlanta Electricals, Oriana Power, Apollo Micro Systems, Sahasra Electronics, Aimtron Electronics.
+
+Sources for section C: [Quality Power](https://www.multibagg.ai/market-pulse/articles/quality-power-q4-93879), [Atlanta Electricals](https://scanx.trade/stock-market-news/companies/atlanta-electricals-fy26-results-revenue-up-48-1-851-crore/51541005), [Genus Power](https://www.multibagg.ai/market-pulse/articles/genus-fy26-94281), [Voltamp](https://www.investywise.com/voltamp-transformers-fy26-earnings-and-strategic-update/), [Shilchar](https://www.multibagg.ai/market-pulse/articles/shilchar-fy26-93353), [HPL](https://electricalmirror.net/hpl-electric-fy26-revenue-ebitda-growth/), [Oriana](https://scanx.trade/stock-market-news/companies/oriana-power-fy26-revenue-rises-83-7-to-inr-1-814-crore/42693460), [Waaree / Premier](https://www.saurenergy.com/solar-energy-news/fy26-waaree-premier-energies-and-emmvee-lead-indias-solar-manufacturing-surge-12019844), [KPI Green](https://marketchacha.com/companies/KPIGREEN), [Apollo Micro Systems](https://theprint.in/ani-press-releases/apollo-micro-systems-delivers-historic-performance-fy26-revenue-surged-to-inr-904-cr-up-61-yoy-as-against-inr-562-cr-in-fy25-q4fy26-revenue-up-81-yoy/2935106/), [Sahasra](https://www.multibagg.ai/market-pulse/articles/fy26-q1fy27-1635051501), [Aimtron](https://tradebrains.in/ems-stock-with-76-revenue-growth-guidance-for-fy26-to-add-to-your-watchlist/), [Amber](https://scanx.trade/stock-market-news/companies/amber-enterprises-fy26-consolidated-revenue-up-22-12-186-crore/51105115), [PG Electroplast](https://www.multibagg.ai/market-pulse/articles/pgel-fy26-95175), [Cyient DLM](https://www.angelone.in/news/stocks/cyient-dlm-fy26-results-revenue-falls-yoy-order-book-hits-high), [Robotics](https://inc42.com/buzz/automation-startup-unbox-robotics-raises-28-mn-to-expand-global-presence/), [Robotics overview](https://nivezo.substack.com/p/nivezo-deep-research-we-asked-to)
+
 ## Separate track: recent SME IPO filers (fit, but growth not yet checked)
 
 Sabari Construction Technologies, Suntek Axpress, Steelbuild Infra, Ideas Electricals & Engineers, Oremet Alloys, Abacus Lifestyle Brands, Kasliwal Projects. Each IPO draft shows 3 years of revenue; check those for growth.
