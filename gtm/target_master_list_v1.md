@@ -95,7 +95,7 @@ Draft · 9 Dec 2026 · Combines every company shortlisted so far. Figures and so
 
 | # | Company | Type | Revenue | Growth | Note | Status |
 |---|---|---|---|---|---|---|
-| 51 | Quality Power Electrical Equipments | Listed | ~1,007 | ~157% | Grid / HVDC; acquisitions | not started |
+| 51 | Quality Power Electrical Equipments | Listed | ~1,007 | ~157% | Grid / HVDC; acquisitions | done (founder_pain/01_quality_power.md) |
 | 52 | Atlanta Electricals | Listed | 1,851 | ~49% | Transformers | not started |
 | 53 | Genus Power | Listed | ~4,821 | ~91% | Smart meters | not started |
 | 54 | RR Kabel | Listed | 2,536 (Q3 only) | ~42% (Q3) | Cables | not started |
